@@ -1,0 +1,589 @@
+fileFormatVersion: 2
+guid: d1039ca0196eb7e4b9a9a8dd59582730
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2280601609560757671
+    second: Pi7_Player_0
+  - first:
+      213: 18309196908672857
+    second: Pi7_Player_1
+  - first:
+      213: 5754851120277919627
+    second: Pi7_Player_2
+  - first:
+      213: 3482628848310026566
+    second: Pi7_Player_3
+  - first:
+      213: -2417931078178413392
+    second: Pi7_Player_4
+  - first:
+      213: -397347860518555472
+    second: Pi7_Player_5
+  - first:
+      213: -1941382895611019810
+    second: Pi7_Player_6
+  - first:
+      213: 8917484738643434351
+    second: Pi7_Player_7
+  - first:
+      213: 2590834065503028489
+    second: Pi7_Player_8
+  - first:
+      213: 7334293787171882178
+    second: Pi7_Player_9
+  - first:
+      213: -103368300946617947
+    second: Pi7_Player_10
+  - first:
+      213: 6118542075896602960
+    second: Pi7_Player_11
+  - first:
+      213: -8997703375322975491
+    second: Pi7_Player_12
+  - first:
+      213: -6643914719359672681
+    second: Pi7_Player_13
+  - first:
+      213: -3325538105526046600
+    second: Pi7_Player_14
+  - first:
+      213: -3190870917289052934
+    second: Pi7_Player_15
+  - first:
+      213: 4665030342636198095
+    second: Pi7_Player_16
+  - first:
+      213: -4343517164723217191
+    second: Pi7_Player_17
+  - first:
+      213: -2431252579845242595
+    second: Pi7_Player_18
+  - first:
+      213: -8777640952879364383
+    second: Pi7_Player_19
+  - first:
+      213: -7628623603647432239
+    second: Pi7_Player_20
+  - first:
+      213: 321868046175031860
+    second: Pi7_Player_21
+  - first:
+      213: 4538570881818117398
+    second: Pi7_Player_22
+  - first:
+      213: -1291840301294135702
+    second: Pi7_Player_23
+  - first:
+      213: 5965867304301944389
+    second: Pi7_Player_24
+  - first:
+      213: 6002818539531404175
+    second: Pi7_Player_25
+  - first:
+      213: 6220530882566071872
+    second: Pi7_Player_26
+  - first:
+      213: -8898484046099816546
+    second: Pi7_Player_27
+  - first:
+      213: -6958738475202536247
+    second: Pi7_Player_28
+  - first:
+      213: 6117987874271827964
+    second: Pi7_Player_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pi7_Player_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 372
+        width: 95
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a62f35beca950e0800000000000000
+      internalID: -2280601609560757671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_1
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 372
+        width: 95
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9573dd91e1c014000800000000000000
+      internalID: 18309196908672857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_2
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 372
+        width: 95
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b879c677a965ddf40800000000000000
+      internalID: 5754851120277919627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_3
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 372
+        width: 96
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6410c0c5c78c45030800000000000000
+      internalID: 3482628848310026566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_4
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 245
+        width: 95
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b46cc1ce78c17ed0800000000000000
+      internalID: -2417931078178413392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_5
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 246
+        width: 92
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0b781e9365c7af0800000000000000
+      internalID: -397347860518555472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_6
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 248
+        width: 94
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddf516da82de05e0800000000000000
+      internalID: -1941382895611019810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_7
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 247
+        width: 95
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b1fc87f1541cb70800000000000000
+      internalID: 8917484738643434351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_8
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 118
+        width: 119
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9050a421bdd74f320800000000000000
+      internalID: 2590834065503028489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_10
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 119
+        width: 106
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a98a05f313c09ef0800000000000000
+      internalID: -103368300946617947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_12
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 120
+        width: 120
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df27a87b37cb12380800000000000000
+      internalID: -8997703375322975491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_14
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 119
+        width: 95
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870381566b059d1d0800000000000000
+      internalID: -3325538105526046600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_20
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 4
+        width: 117
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d93f6b204fa12690800000000000000
+      internalID: -7628623603647432239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_23
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 0
+        width: 95
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6654d62716721ee0800000000000000
+      internalID: -1291840301294135702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_24
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 0
+        width: 95
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ed80a64b40bc250800000000000000
+      internalID: 5965867304301944389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pi7_Player_27
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2
+        width: 99
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f5db008eb328480800000000000000
+      internalID: -8898484046099816546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dd13620c4ee9caa48b59ba467219f606
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pi7_Player_0: -2280601609560757671
+      Pi7_Player_1: 18309196908672857
+      Pi7_Player_10: -103368300946617947
+      Pi7_Player_11: 6118542075896602960
+      Pi7_Player_12: -8997703375322975491
+      Pi7_Player_13: -6643914719359672681
+      Pi7_Player_14: -3325538105526046600
+      Pi7_Player_15: -3190870917289052934
+      Pi7_Player_16: 4665030342636198095
+      Pi7_Player_17: -4343517164723217191
+      Pi7_Player_18: -2431252579845242595
+      Pi7_Player_19: -8777640952879364383
+      Pi7_Player_2: 5754851120277919627
+      Pi7_Player_20: -7628623603647432239
+      Pi7_Player_21: 321868046175031860
+      Pi7_Player_22: 4538570881818117398
+      Pi7_Player_23: -1291840301294135702
+      Pi7_Player_24: 5965867304301944389
+      Pi7_Player_25: 6002818539531404175
+      Pi7_Player_26: 6220530882566071872
+      Pi7_Player_27: -8898484046099816546
+      Pi7_Player_28: -6958738475202536247
+      Pi7_Player_29: 6117987874271827964
+      Pi7_Player_3: 3482628848310026566
+      Pi7_Player_4: -2417931078178413392
+      Pi7_Player_5: -397347860518555472
+      Pi7_Player_6: -1941382895611019810
+      Pi7_Player_7: 8917484738643434351
+      Pi7_Player_8: 2590834065503028489
+      Pi7_Player_9: 7334293787171882178
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
